@@ -79,10 +79,18 @@ Sửa `extension.json` → tăng `version` → push lên `main` → cập nhật
 Mở issue hoặc pull request. Mọi thay đổi phải giữ nguyên tắc: chỉ mod hình ảnh, không gian lận, không đóng gói tài sản thương hiệu.
 
 ## ✍️ Tác giả / Authors <a name = "authors"></a>
-- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project**
+- [YomiHub-Project](https://github.com/YomiHub-Project) — Publisher: **Yomi-Project** (extension, manifest, launcher).
+- Tác giả các dự án GitHub liên quan tới game này / Authors of the related GitHub projects:
+  - [uyujkk/EndfieldBridge](https://github.com/uyujkk/EndfieldBridge) — tác giả **uyujkk**, giấy phép AGPL-3.0 (tham khảo)
+  - [SpectrumQT/EFMI-Tools](https://github.com/SpectrumQT/EFMI-Tools) — tác giả **SpectrumQT**, giấy phép GPL-3.0 (tham khảo)
+  - [wakka810/3dmigoto-arknights-endfield](https://github.com/wakka810/3dmigoto-arknights-endfield) — tác giả **wakka810**, giấy phép GPL-3.0 (đã tích hợp)
+  - [jing-hy/EndfieldModController](https://github.com/jing-hy/EndfieldModController) — tác giả **jing-hy**, giấy phép AGPL-3.0 (đã tích hợp)
+  - [Dr-hydra/Better-Endfield](https://github.com/Dr-hydra/Better-Endfield) — tác giả **Dr-hydra**, giấy phép AGPL-3.0 (tham khảo: tham khảo tinh chỉnh Endfield)
+  - [SpectrumQT/EFMI-Package](https://github.com/SpectrumQT/EFMI-Package) — tác giả **SpectrumQT**, giấy phép GPL-3.0 (đã tích hợp)
+- Danh sách đầy đủ (gồm trình quản lý mod, công cụ chung, phần mềm đi kèm, dự án không tích hợp và lý do): **[CREDITS.md](CREDITS.md)**.
 
 ## 🎉 Ghi nhận / Acknowledgements <a name = "acknowledgement"></a>
-- Tham khảo: SpectrumQT/EFMI-Package, SpectrumQT/EFMI-Tools, wakka810/3dmigoto-arknights-endfield, jing-hy/EndfieldModController, uyujkk/EndfieldBridge; mô hình extension của Aniyomi / Mangayomi / Nekoyomi.
+- Mô hình extension: aniyomiorg/aniyomi, kodjodevf/mangayomi, Seguaz/Nekoyomi. Quản lý mod: SpectrumQT/XXMI-Launcher, SilvVF/HoyoModManagerGo, jpbhatt21 & uyujkk/Integrated Mod Manager, Nexus-Mods/NexusMods.App.
 - Tên, logo và nhãn hiệu game thuộc về chủ sở hữu tương ứng; dự án không liên kết với nhà phát hành.
 
 ## Giấy phép / License
